@@ -21,4 +21,4 @@ This project uses OpenCV and Python to detect, track, and count vehicles from tr
 - README.md : Project documentation
 
 ## Author
-Abhijith
+VIPIN
